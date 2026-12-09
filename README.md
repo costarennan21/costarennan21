@@ -17,18 +17,6 @@
 
 Sou analista de dados com foco em **Business Intelligence**. Transformo dados operacionais em relatórios e dashboards que ajudam gestores a decidir com clareza, cuidando de todas as etapas: da consulta **SQL** à modelagem e à visualização final no **Power BI**. Hoje estou me especializando em **Engenharia de Dados**.
 
-```python
-class RennanCosta:
-    cargo = "Analista de Dados / BI"
-    stack = ["Power BI", "DAX", "SQL", "Python"]
-    setores = ["Energia", "Indústria", "Saúde", "Construção civil"]
-    estudando = ["Engenharia de Dados", "ETL/ELT",
-                 "Spark", "Airflow", "Cloud"]
-
-    def missao(self):
-        return "Transformar dados operacionais em decisões claras"
-```
-
 ## 🧰 O que eu faço
 
 <table>
@@ -100,16 +88,6 @@ class RennanCosta:
 </table>
 
 > 🚧 **Em construção:** projeto de portfólio de engenharia de dados — pipeline ETL ponta a ponta com dados públicos, da ingestão ao dashboard.
-
-## 🧭 Trilha atual
-
-| Etapa | Status |
-|---|:---:|
-| BI e visualização (Power BI, DAX, Power Query) | ✅ |
-| Automação com Python | ✅ |
-| SQL avançado e modelagem dimensional | 🔄 |
-| Pipelines ETL/ELT | 🔄 |
-| Spark, Airflow e cloud | ⏳ |
 
 ## 📫 Vamos conversar
 
