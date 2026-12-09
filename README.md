@@ -53,9 +53,9 @@ Hoje estou me especializando em **Engenharia de Dados**: pipelines, ETL/ELT, mod
 
 | Projeto | Descrição | Stack |
 |---|---|---|
-| [**Avl-Barbearia**](https://github.com/costarennan21/Avl-Barbearia) | Sistema para registrar e analisar avaliações de atendimento de uma barbearia | Python |
-| [**automacao_dia_dia**](https://github.com/costarennan21/automacao_dia_dia) | Scripts para automatizar tarefas recorrentes do trabalho | Python |
-| [**estudo**](https://github.com/costarennan21/estudo) | Exercícios e anotações da minha trilha de estudos | Python |
+| [**automacoes-relatorios**](https://github.com/costarennan21/automacoes-relatorios) | Automações da rotina de BI: regras de negócio com pandas, relatórios em Excel, Outlook + Power Query e extração de dados de PDFs | Python · pandas · openpyxl · pdfplumber |
+| [**avaliacao-barbearia**](https://github.com/costarennan21/avaliacao-barbearia) | Coleta e modelagem de dados de satisfação de clientes, com banco relacional e dados sintéticos | SQL · MariaDB · Python · PHP |
+| [**estudos-python**](https://github.com/costarennan21/estudos-python) | Primeiros scripts e a evolução das automações de relatórios | Python |
 
 > 🚧 **Em construção:** projetos de portfólio de engenharia de dados — pipeline ETL ponta a ponta com dados públicos, da ingestão ao dashboard.
 
