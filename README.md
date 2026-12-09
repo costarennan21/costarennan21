@@ -22,7 +22,8 @@ class RennanCosta:
     cargo = "Analista de Dados / BI"
     stack = ["Power BI", "DAX", "SQL", "Python"]
     setores = ["Energia", "Indústria", "Saúde", "Construção civil"]
-    estudando = ["Engenharia de Dados", "ETL/ELT", "Spark", "Airflow", "Cloud"]
+    estudando = ["Engenharia de Dados", "ETL/ELT",
+                 "Spark", "Airflow", "Cloud"]
 
     def missao(self):
         return "Transformar dados operacionais em decisões claras"
